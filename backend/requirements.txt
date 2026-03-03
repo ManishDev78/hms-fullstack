@@ -1,0 +1,14 @@
+fastapi[standard]==0.115.6
+uvicorn[standard]==0.34.0
+pydantic==2.10.5
+pydantic-settings==2.8.1
+pymongo==4.9.2
+motor==3.6.0          # optional if you use async MongoDB
+python-dotenv==1.0.1
+bcrypt==4.2.1
+passlib==1.7.4
+PyJWT==2.10.1
+requests==2.32.3
+httpx==0.28.1
+email_validator==2.2.0
+dnspython==2.7.0
